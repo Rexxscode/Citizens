@@ -1,0 +1,39 @@
+@import "/vendor/filament/filament/resources/css/theme.css";
+@config "../../../../tailwind.config.js";
+
+:root {
+    --citizens-emerald: #10b981;
+    --citizens-diamond: #38bdf8;
+}
+
+.fi-body {
+    background:
+        radial-gradient(circle at 8% 0%, rgba(16, 185, 129, 0.14), transparent 30%),
+        radial-gradient(circle at 100% 0%, rgba(56, 189, 248, 0.12), transparent 35%),
+        #040913;
+}
+
+.fi-sidebar {
+    backdrop-filter: blur(10px);
+    background: rgba(6, 11, 23, 0.88);
+    border-right: 1px solid rgba(56, 189, 248, 0.15);
+}
+
+.fi-topbar {
+    backdrop-filter: blur(10px);
+    background: rgba(6, 11, 23, 0.65);
+    border-bottom: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.fi-section,
+.fi-card,
+.fi-ta-ctn,
+.fi-widget {
+    border: 1px solid rgba(51, 65, 85, 0.75);
+    border-radius: 0.875rem;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.6));
+}
+
+.fi-btn-color-primary {
+    box-shadow: 0 6px 18px rgba(16, 185, 129, 0.25);
+}

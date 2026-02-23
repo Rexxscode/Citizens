@@ -1,0 +1,431 @@
+2026-01-27 07:40:27.939 [info] Activating Laravel Extension...
+2026-01-27 07:40:27.939 [info] Started
+2026-01-27 07:40:27.939 [info] Checking herd PHP installation: herd which-php
+2026-01-27 07:40:27.939 [info] Checking valet PHP installation: valet which-php
+2026-01-27 07:40:27.939 [info] Checking sail PHP installation: ./vendor/bin/sail ps
+2026-01-27 07:40:27.939 [info] Checking lando PHP installation: lando php -r "echo PHP_BINARY;"
+2026-01-27 07:40:27.939 [info] Checking ddev PHP installation: ddev php -r "echo PHP_BINARY;"
+2026-01-27 07:40:27.939 [info] Checking local PHP installation: php -r "echo PHP_BINARY;"
+2026-01-27 07:40:27.939 [info] Using local PHP installation: C:\xampp\php\php.exe
+2026-01-27 07:40:33.358 [error]
+2026-01-27 07:41:00.887 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:41:00.887 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:41:00.887 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:41:00.888 [error] Error:
+ Eloquent Attributes and Relations
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:41:00.888 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-5b6a8384942db1c03ab2ddca280c9dbf.php"
+2026-01-27 07:41:00.888 [error] Eloquent Attributes and Relations
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:47:33.503 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:33.503 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:47:33.503 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:33.503 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:33.503 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:33.503 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:33.503 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:33.504 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:47:33.504 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:37.663 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:47:37.663 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:37.663 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:47:39.722 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:39.722 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:39.722 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:39.723 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:39.723 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:47:39.723 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:39.723 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:39.723 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:47:39.723 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:44.842 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:47:44.842 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:44.842 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Models\Attachment.php on line 4
+
+2026-01-27 07:47:46.494 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:46.495 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:47:46.495 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:46.495 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:46.495 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:47:46.495 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:46.496 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:46.496 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:46.496 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:55.891 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:55.891 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:47:55.891 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:55.892 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:55.892 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:55.892 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:55.892 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:55.892 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:47:55.892 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:57.120 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:57.120 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:47:57.120 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:57.121 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:57.121 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:57.121 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:57.121 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:57.121 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:47:57.121 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:59.192 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:59.192 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:47:59.192 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:59.192 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:59.192 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:47:59.192 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:59.193 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:47:59.193 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:47:59.193 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:01.814 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:01.814 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:48:01.814 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:01.815 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:01.815 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:48:01.815 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:01.815 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:01.815 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:48:01.815 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:13.325 [error] Error:
+ Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:13.325 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-f613d6a3d267805582334742522e87f1.php"
+2026-01-27 07:48:13.325 [error] Auth Data
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:13.325 [error] Error:
+ App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:13.325 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-31b934f114eabc246b541addb8b458e3.php"
+2026-01-27 07:48:13.325 [error] App Bindings
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:13.325 [error] Error:
+ Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:48:13.325 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-7563160ca998bde672640aa1e68dfd08.php"
+2026-01-27 07:48:13.325 [error] Custom Blade Directives
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:00.507 [error] Error:
+ Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:00.507 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-6d96201ad95cad12367117063c707ebf.php"
+2026-01-27 07:50:00.507 [error] Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:00.508 [error] Error:
+ Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:00.508 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-5802e590a92e23606bb54d2909564178.php"
+2026-01-27 07:50:00.508 [error] Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:02.271 [error] Error:
+ Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:02.271 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-6d96201ad95cad12367117063c707ebf.php"
+2026-01-27 07:50:02.271 [error] Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:02.272 [error] Error:
+ Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:02.272 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-5802e590a92e23606bb54d2909564178.php"
+2026-01-27 07:50:02.272 [error] Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:48.474 [error] Error:
+ Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:48.474 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-5802e590a92e23606bb54d2909564178.php"
+2026-01-27 07:50:48.474 [error] Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:48.474 [error] Error:
+ Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:50:48.474 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-6d96201ad95cad12367117063c707ebf.php"
+2026-01-27 07:50:48.474 [error] Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:51:33.165 [error]
+2026-01-27 07:53:37.794 [error] Error:
+ HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:37.794 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-af6a300c8cbdb761fde4dbad46137744.php"
+2026-01-27 07:53:37.794 [error] HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:48.086 [error] Error:
+ HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:48.086 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-af6a300c8cbdb761fde4dbad46137744.php"
+2026-01-27 07:53:48.086 [error] HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:49.753 [error] Error:
+ HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:49.753 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-af6a300c8cbdb761fde4dbad46137744.php"
+2026-01-27 07:53:49.753 [error] HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:50.815 [error] Error:
+ HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:50.815 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-af6a300c8cbdb761fde4dbad46137744.php"
+2026-01-27 07:53:50.815 [error] HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:59.432 [error] Error:
+ HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:53:59.432 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-af6a300c8cbdb761fde4dbad46137744.php"
+2026-01-27 07:53:59.432 [error] HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:54:07.581 [error] Error:
+ HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:54:07.581 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-af6a300c8cbdb761fde4dbad46137744.php"
+2026-01-27 07:54:07.581 [error] HTTP Routes
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:55:05.264 [error] Error:
+ Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:55:05.264 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-5802e590a92e23606bb54d2909564178.php"
+2026-01-27 07:55:05.264 [error] Paths
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:55:05.264 [error] Error:
+ Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
+2026-01-27 07:55:05.264 [error] "C:\xampp\php\php.exe" "d:\RexProject\Website\Citizens - Minecraft Project Management\vendor\_laravel_ide\discover-6d96201ad95cad12367117063c707ebf.php"
+2026-01-27 07:55:05.265 [error] Configs
+
+PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in D:\RexProject\Website\Citizens - Minecraft Project Management\app\Providers\AuthServiceProvider.php on line 4
+
